@@ -1,0 +1,368 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 766
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,1.27,1.06,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:46.28,0:00:47.56,Default,,0,0,0,,Searching for subject
+Dialogue: 0,0:00:47.64,0:00:48.76,Default,,0,0,0,,to be joinified.
+Dialogue: 0,0:00:52.84,0:00:53.96,Default,,0,0,0,,Target acquired.
+Dialogue: 0,0:00:56.12,0:00:57.28,Default,,0,0,0,,Hey, what are you doing?
+Dialogue: 0,0:00:57.64,0:00:58.52,Default,,0,0,0,,Get away from me.
+Dialogue: 0,0:00:58.64,0:00:59.72,Default,,0,0,0,,Help!
+Dialogue: 0,0:00:59.84,0:01:02.48,Default,,0,0,0,,You will be joinified.
+Dialogue: 0,0:01:02.96,0:01:03.92,Default,,0,0,0,,No, you can't.
+Dialogue: 0,0:01:04.04,0:01:05.04,Default,,0,0,0,,You can't make me.
+Dialogue: 0,0:01:06.40,0:01:09.84,Default,,0,0,0,,The others have joined,\Nand so will you.
+Dialogue: 0,0:01:10.32,0:01:11.36,Default,,0,0,0,,Get away from me.
+Dialogue: 0,0:01:13.36,0:01:15.48,Default,,0,0,0,,Join us!
+Dialogue: 0,0:01:20.04,0:01:21.68,Default,,0,0,0,,That's not funny, guys!
+Dialogue: 0,0:01:22.16,0:01:23.52,Default,,0,0,0,,I don't get you, Numbuh 4.
+Dialogue: 0,0:01:23.64,0:01:25.24,Default,,0,0,0,,Why don't you come\Ntrick-or-treating with us?
+Dialogue: 0,0:01:25.64,0:01:26.84,Default,,0,0,0,,Are you kidding?
+Dialogue: 0,0:01:26.96,0:01:28.88,Default,,0,0,0,,Halloween's for stupid babies
+Dialogue: 0,0:01:29.00,0:01:30.84,Default,,0,0,0,,who like dressing up like girly
+Dialogue: 0,0:01:30.96,0:01:33.76,Default,,0,0,0,,butterflies and begging\Nadults for candy.
+Dialogue: 0,0:01:35.56,0:01:39.68,Default,,0,0,0,,Uh, that is, unless you're\Ninto that kind of stuff, I mean.
+Dialogue: 0,0:01:39.92,0:01:41.96,Default,,0,0,0,,Well, Numbuh 5 thinks
+Dialogue: 0,0:01:42.08,0:01:44.88,Default,,0,0,0,,you don't even know\Nhow to trick-or-treat.
+Dialogue: 0,0:01:45.52,0:01:46.52,Default,,0,0,0,,Yeah, right.
+Dialogue: 0,0:01:46.84,0:01:48.44,Default,,0,0,0,,Trick-or-treating would be easy
+Dialogue: 0,0:01:48.56,0:01:50.88,Default,,0,0,0,,as one, two, six with me.
+Dialogue: 0,0:01:51.20,0:01:53.60,Default,,0,0,0,,Are you sure you're not scared?
+Dialogue: 0,0:01:53.72,0:01:54.64,Default,,0,0,0,,No way!
+Dialogue: 0,0:01:54.84,0:01:57.28,Default,,0,0,0,,I bet I could get 80 bazillion times
+Dialogue: 0,0:01:57.40,0:02:00.72,Default,,0,0,0,,as much candy as all\Nfour of you guys combined.
+Dialogue: 0,0:02:01.12,0:02:02.96,Default,,0,0,0,,All right, you're on.
+Dialogue: 0,0:02:03.12,0:02:03.92,Default,,0,0,0,,I'm on what?
+Dialogue: 0,0:02:04.00,0:02:06.24,Default,,0,0,0,,No, captain brainizoid.
+Dialogue: 0,0:02:06.56,0:02:09.44,Default,,0,0,0,,Numbuh 2 means\Nwe will take your bet.
+Dialogue: 0,0:02:09.84,0:02:13.36,Default,,0,0,0,,Whoever gets more candy\Nby the end of the night, wins.
+Dialogue: 0,0:02:13.60,0:02:14.28,Default,,0,0,0,,Fine.
+Dialogue: 0,0:02:14.36,0:02:15.20,Default,,0,0,0,,Fine.
+Dialogue: 0,0:02:15.56,0:02:16.52,Default,,0,0,0,,And remember,
+Dialogue: 0,0:02:16.64,0:02:20.84,Default,,0,0,0,,you get more candy\Nif you wear a beautiful costume.
+Dialogue: 0,0:02:22.76,0:02:25.20,Default,,0,0,0,,Oh, and don't forget to wear\Nyour tutu, pretty boy.
+Dialogue: 0,0:02:25.32,0:02:26.20,Default,,0,0,0,,It's cold out there.
+Dialogue: 0,0:02:26.32,0:02:27.08,Default,,0,0,0,,Oh!
+Dialogue: 0,0:02:27.20,0:02:29.44,Default,,0,0,0,,I am not wearing a costume.
+Dialogue: 0,0:02:30.04,0:02:31.44,Default,,0,0,0,,And I am not pretty.
+Dialogue: 0,0:02:31.92,0:02:33.04,Default,,0,0,0,,I'm handsome.
+Dialogue: 0,0:02:41.84,0:02:43.56,Default,,0,0,0,,Okay, Numbuh 4, here you go.
+Dialogue: 0,0:02:43.92,0:02:46.96,Default,,0,0,0,,Just go up there and\Nshow those adults who's boss.
+Dialogue: 0,0:02:53.24,0:02:55.32,Default,,0,0,0,,Oh, look, Cheryl,\Na young ruffian at the door.
+Dialogue: 0,0:02:55.44,0:02:56.32,Default,,0,0,0,,Oh, dear, Maurice.
+Dialogue: 0,0:02:56.44,0:02:57.72,Default,,0,0,0,,Whatever shall we do?
+Dialogue: 0,0:02:57.84,0:03:00.60,Default,,0,0,0,,Shall we run to the hills to avoid\Nthis ruffian's formidable powers?
+Dialogue: 0,0:03:00.72,0:03:03.28,Default,,0,0,0,,Oh, no, dear, let's buy him off\Nwith a fantastical treasure.
+Dialogue: 0,0:03:03.40,0:03:04.48,Default,,0,0,0,,Surely, you do not mean our
+Dialogue: 0,0:03:04.60,0:03:06.84,Default,,0,0,0,,fantastically yummy scrumptious\Nsingle piece of butterscotch?
+Dialogue: 0,0:03:07.04,0:03:08.00,Default,,0,0,0,,Oh, hurry, dear,
+Dialogue: 0,0:03:08.12,0:03:09.80,Default,,0,0,0,,we can't fend off\Nthis ruffian much longer.
+Dialogue: 0,0:03:14.52,0:03:15.84,Default,,0,0,0,,Cool!
+Dialogue: 0,0:03:16.00,0:03:18.24,Default,,0,0,0,,Trick-or-treating rocks!
+Dialogue: 0,0:03:32.56,0:03:33.68,Default,,0,0,0,,Gotta ring the bell!
+Dialogue: 0,0:03:34.20,0:03:36.80,Default,,0,0,0,,Come to Numbuh 4.
+Dialogue: 0,0:03:37.72,0:03:40.64,Default,,0,0,0,,Well, well, well, thank ye, me boy.
+Dialogue: 0,0:03:40.92,0:03:41.80,Default,,0,0,0,,Hey!
+Dialogue: 0,0:03:41.96,0:03:43.64,Default,,0,0,0,,Give me back my candy!
+Dialogue: 0,0:03:48.36,0:03:49.04,Default,,0,0,0,,Hey!
+Dialogue: 0,0:03:49.16,0:03:51.60,Default,,0,0,0,,Give me back my candy!
+Dialogue: 0,0:03:53.24,0:03:55.72,Default,,0,0,0,,Give me back... my...
+Dialogue: 0,0:03:57.96,0:03:59.16,Default,,0,0,0,,Candy.
+Dialogue: 0,0:04:04.84,0:04:06.96,Default,,0,0,0,,Hey, how's it going, Numbuh 4?
+Dialogue: 0,0:04:08.08,0:04:09.52,Default,,0,0,0,,Just getting started.
+Dialogue: 0,0:04:15.08,0:04:18.24,Default,,0,0,0,,Arr, I love Halloween.
+Dialogue: 0,0:04:18.44,0:04:20.48,Default,,0,0,0,,The whole suburb is ripe with
+Dialogue: 0,0:04:20.60,0:04:23.04,Default,,0,0,0,,kids just aching to be tricked\Nout of their candy
+Dialogue: 0,0:04:23.16,0:04:26.44,Default,,0,0,0,,by Stickybeard and his\Nband of fearsome pirates.
+Dialogue: 0,0:04:29.08,0:04:31.92,Default,,0,0,0,,And, you get to wear costumes, too.
+Dialogue: 0,0:04:32.04,0:04:33.12,Default,,0,0,0,,Look at me.
+Dialogue: 0,0:04:33.32,0:04:35.24,Default,,0,0,0,,I'm dressed like a pirate.
+Dialogue: 0,0:04:36.20,0:04:38.32,Default,,0,0,0,,But ye already are a pirate,
+Dialogue: 0,0:04:38.44,0:04:39.84,Default,,0,0,0,,dumb John Silver.
+Dialogue: 0,0:04:39.96,0:04:42.68,Default,,0,0,0,,Ye can't dress up as a pirate\Nif ye already are one.
+Dialogue: 0,0:04:42.92,0:04:46.40,Default,,0,0,0,,Oh! But I ordered this special.
+Dialogue: 0,0:04:46.56,0:04:48.68,Default,,0,0,0,,Oh, just shut up and steer the ship.
+Dialogue: 0,0:04:51.64,0:04:55.32,Default,,0,0,0,,So let's see what booty\Nwe got from the wee, stupid one.
+Dialogue: 0,0:04:55.88,0:04:56.72,Default,,0,0,0,,What?
+Dialogue: 0,0:04:57.08,0:04:59.48,Default,,0,0,0,,One lousy piece of candy?
+Dialogue: 0,0:04:59.68,0:05:01.84,Default,,0,0,0,,That Numbuh 4 has got to be the
+Dialogue: 0,0:05:01.96,0:05:03.76,Default,,0,0,0,,worst trick-or-treater ever.
+Dialogue: 0,0:05:04.72,0:05:07.84,Default,,0,0,0,,Arr, store it\Nwith the rest of the booty.
+Dialogue: 0,0:05:12.04,0:05:13.92,Default,,0,0,0,,Drop anchor there, dumb John.
+Dialogue: 0,0:05:14.04,0:05:16.84,Default,,0,0,0,,We'll spring our next trap\Nin that cul-de-sac.
+Dialogue: 0,0:05:17.04,0:05:18.72,Default,,0,0,0,,Apologise first.
+Dialogue: 0,0:05:18.84,0:05:21.20,Default,,0,0,0,,You hurt my feelings.
+Dialogue: 0,0:05:21.64,0:05:25.40,Default,,0,0,0,,Oh, you're supposed\Nto be an evil pirate.
+Dialogue: 0,0:05:26.20,0:05:28.12,Default,,0,0,0,,So park the ship, already.
+Dialogue: 0,0:05:32.44,0:05:37.28,Default,,0,0,0,,Now, let's see\Nwhat candy comes our way next.
+Dialogue: 0,0:05:38.24,0:05:40.72,Default,,0,0,0,,Ooh, someone's coming.
+Dialogue: 0,0:05:40.84,0:05:42.84,Default,,0,0,0,,What? Where?
+Dialogue: 0,0:05:47.24,0:05:49.80,Default,,0,0,0,,Ahh! A ghost!
+Dialogue: 0,0:05:49.92,0:05:51.88,Default,,0,0,0,,Everybody run!
+Dialogue: 0,0:05:52.00,0:05:53.92,Default,,0,0,0,,Everybody run!
+Dialogue: 0,0:05:54.04,0:05:56.48,Default,,0,0,0,,Get ahold of yourself, matey.
+Dialogue: 0,0:05:56.60,0:06:00.92,Default,,0,0,0,,It's just a costume,\Nso shut your porthole.
+Dialogue: 0,0:06:01.04,0:06:02.36,Default,,0,0,0,,Come on, boys.
+Dialogue: 0,0:06:13.08,0:06:14.64,Default,,0,0,0,,Why, thank ye.
+Dialogue: 0,0:06:30.52,0:06:31.68,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:06:33.96,0:06:34.88,Default,,0,0,0,,Oh, great!
+Dialogue: 0,0:06:35.36,0:06:38.56,Default,,0,0,0,,How am I gonna find my bag\Nin all this candy?
+Dialogue: 0,0:06:38.96,0:06:41.24,Default,,0,0,0,,Come on, come on, come on.
+Dialogue: 0,0:06:41.56,0:06:43.00,Default,,0,0,0,,It's gotta be here somewhere.
+Dialogue: 0,0:06:43.28,0:06:44.24,Default,,0,0,0,,Oh, man.
+Dialogue: 0,0:06:44.36,0:06:47.00,Default,,0,0,0,,I'm never gonna win\Nthe bet at this rate.
+Dialogue: 0,0:06:47.28,0:06:48.36,Default,,0,0,0,,Aha!
+Dialogue: 0,0:06:51.56,0:06:53.60,Default,,0,0,0,,Catch you later, suckers!
+Dialogue: 0,0:06:55.60,0:06:58.44,Default,,0,0,0,,Ha ha, score one for Numbuh 4.
+Dialogue: 0,0:06:58.56,0:07:01.72,Default,,0,0,0,,Now, all I have to do\Nis get a whole,
+Dialogue: 0,0:07:01.84,0:07:03.44,Default,,0,0,0,,huge bunch of candy
+Dialogue: 0,0:07:03.56,0:07:08.60,Default,,0,0,0,,before the others finish\Ntheir trick-or-treating.
+Dialogue: 0,0:07:09.96,0:07:11.96,Default,,0,0,0,,Oh, crud.
+Dialogue: 0,0:07:18.16,0:07:22.36,Default,,0,0,0,,Oh, dear, look at all this\Nyummy candy I've got.
+Dialogue: 0,0:07:24.36,0:07:26.48,Default,,0,0,0,,I can barely carry it.
+Dialogue: 0,0:07:28.92,0:07:33.68,Default,,0,0,0,,Maybe I'll trick-or-treat at\Nthis unsuspicious house next.
+Dialogue: 0,0:07:37.56,0:07:41.00,Default,,0,0,0,,Nah, I've already got\Ntoo much candy.
+Dialogue: 0,0:07:41.16,0:07:44.20,Default,,0,0,0,,I mean,\Neven a horde of candy pirates
+Dialogue: 0,0:07:44.32,0:07:46.16,Default,,0,0,0,,couldn't finish all this off.
+Dialogue: 0,0:07:54.56,0:07:55.52,Default,,0,0,0,,Suckers.
+Dialogue: 0,0:07:58.76,0:08:01.16,Default,,0,0,0,,Uh, ahoy, mate.
+Dialogue: 0,0:08:01.36,0:08:03.88,Default,,0,0,0,,The captain-guy says to...
+Dialogue: 0,0:08:04.00,0:08:06.96,Default,,0,0,0,,I don't care what the captain says!
+Dialogue: 0,0:08:08.08,0:08:10.08,Default,,0,0,0,,Fine, I'm a pirate.
+Dialogue: 0,0:08:10.36,0:08:12.96,Default,,0,0,0,,That doesn't mean\NI don't have feelings.
+Dialogue: 0,0:08:13.32,0:08:16.96,Default,,0,0,0,,But with him,\Nit's all about the candy
+Dialogue: 0,0:08:17.08,0:08:21.64,Default,,0,0,0,,and the beard and\Nbeing a big meanie.
+Dialogue: 0,0:08:22.32,0:08:24.64,Default,,0,0,0,,Well, I quit.
+Dialogue: 0,0:08:25.72,0:08:26.64,Default,,0,0,0,,That's right.
+Dialogue: 0,0:08:27.72,0:08:29.36,Default,,0,0,0,,I'm not gonna take it anymore.
+Dialogue: 0,0:08:29.76,0:08:30.80,Default,,0,0,0,,Cool.
+Dialogue: 0,0:08:33.16,0:08:35.88,Default,,0,0,0,,Steer the ship yourself, wiseacre!
+Dialogue: 0,0:08:36.68,0:08:37.56,Default,,0,0,0,,Gotta go.
+Dialogue: 0,0:08:38.96,0:08:41.92,Default,,0,0,0,,So, what does\Nthe new booty taste like?
+Dialogue: 0,0:08:44.72,0:08:46.56,Default,,0,0,0,,Tastes like a brick.
+Dialogue: 0,0:08:46.96,0:08:47.68,Default,,0,0,0,,Hey!
+Dialogue: 0,0:08:47.76,0:08:50.96,Default,,0,0,0,,Brick-or-treat, captain cavity!
+Dialogue: 0,0:08:55.76,0:08:57.28,Default,,0,0,0,,Yo!
+Dialogue: 0,0:08:59.32,0:09:00.96,Default,,0,0,0,,That was easy.
+Dialogue: 0,0:09:01.16,0:09:04.24,Default,,0,0,0,,A shipload of candy for me,\Nand I've won the bet.
+Dialogue: 0,0:09:04.36,0:09:07.00,Default,,0,0,0,,I can't wait to see\Nthe looks on their face.
+Dialogue: 0,0:09:39.40,0:09:41.16,Default,,0,0,0,,Okay, okay! I'll go!
+Dialogue: 0,0:09:45.48,0:09:46.52,Default,,0,0,0,,Run away.
+Dialogue: 0,0:09:47.52,0:09:50.24,Default,,0,0,0,,Hah! That's right, run!
+Dialogue: 0,0:09:50.36,0:09:52.88,Default,,0,0,0,,Had enough of Numbuh 4, have you?
+Dialogue: 0,0:09:53.16,0:09:56.72,Default,,0,0,0,,Well, I was just getting started.
+Dialogue: 0,0:10:03.76,0:10:06.72,Default,,0,0,0,,Man, that has to be\Nthe best Halloween ever.
+Dialogue: 0,0:10:07.04,0:10:09.56,Default,,0,0,0,,I can't wait to see the\Nexpression on Numbuh 4's face
+Dialogue: 0,0:10:09.68,0:10:11.60,Default,,0,0,0,,when he sees\Nhow bad we've beat him.
+Dialogue: 0,0:10:13.52,0:10:15.60,Default,,0,0,0,,Well, Numbuh 5 got some
+Dialogue: 0,0:10:15.72,0:10:18.16,Default,,0,0,0,,serious candy sorting to do tonight.
+Dialogue: 0,0:10:18.40,0:10:21.08,Default,,0,0,0,,Sorting?\NI'm going eat mine all at once.
+Dialogue: 0,0:10:21.36,0:10:24.24,Default,,0,0,0,,I hope Numbuh 4 didn't do too bad
+Dialogue: 0,0:10:24.36,0:10:26.08,Default,,0,0,0,,with his trick-or-treating.
+Dialogue: 0,0:10:27.40,0:10:29.40,Default,,0,0,0,,He probably got like one
+Dialogue: 0,0:10:29.96,0:10:33.76,Default,,0,0,0,,measly piece of butterscotch?
+Dialogue: 0,0:10:43.40,0:10:44.64,Default,,0,0,0,,Hey, guys.
+Dialogue: 0,0:10:44.96,0:10:48.28,Default,,0,0,0,,So, who's going to help\Nthe winner sort his candy?
+Dialogue: 0,0:10:48.92,0:10:50.92,Default,,0,0,0,,Hey, Numbuh 2, is that butterscotch?
+Dialogue: 0,0:10:51.04,0:10:51.88,Default,,0,0,0,,I'll trade you.
+Dialogue: 0,0:11:16.20,0:11:17.12,Default,,0,0,0,,Let go!
+Dialogue: 0,0:11:17.24,0:11:19.28,Default,,0,0,0,,Head for the spaceship!
+Dialogue: 0,0:11:20.28,0:11:21.76,Default,,0,0,0,,I said, "go"!
+Dialogue: 0,0:11:21.96,0:11:23.56,Default,,0,0,0,,We're not leaving you behind!
+Dialogue: 0,0:11:23.68,0:11:25.60,Default,,0,0,0,,This is not open for discussion!
+Dialogue: 0,0:11:25.72,0:11:26.40,Default,,0,0,0,,What?
+Dialogue: 0,0:11:26.48,0:11:27.80,Default,,0,0,0,,Ashley!
+Dialogue: 0,0:11:31.24,0:11:32.56,Default,,0,0,0,,Now, let go of me!
+Dialogue: 0,0:11:33.76,0:11:35.24,Default,,0,0,0,,Run, you fools.
+Dialogue: 0,0:11:37.08,0:11:38.04,Default,,0,0,0,,You heard the commander.
+Dialogue: 0,0:11:38.16,0:11:38.92,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:11:39.04,0:11:40.88,Default,,0,0,0,,What about Numbuh 78?
+Dialogue: 0,0:11:41.00,0:11:42.44,Default,,0,0,0,,It's too late!
+Dialogue: 0,0:11:46.60,0:11:47.84,Default,,0,0,0,,I'm going back!
+Dialogue: 0,0:11:47.96,0:11:49.84,Default,,0,0,0,,I can't leave Numbuh 78!
+Dialogue: 0,0:11:49.96,0:11:50.80,Default,,0,0,0,,You heard the boss!
+Dialogue: 0,0:11:51.04,0:11:53.16,Default,,0,0,0,,We are leaving now!
+Dialogue: 0,0:11:58.76,0:12:00.36,Default,,0,0,0,,Numbuh 34!
+Dialogue: 0,0:12:02.12,0:12:02.96,Default,,0,0,0,,Go!
+Dialogue: 0,0:12:17.08,0:12:17.84,Default,,0,0,0,,You want a piece of this?
+Dialogue: 0,0:12:17.96,0:12:19.24,Default,,0,0,0,,Come on, I'll take you all on.
+Dialogue: 0,0:12:20.16,0:12:20.92,Default,,0,0,0,,No! No!
+Dialogue: 0,0:12:21.04,0:12:22.88,Default,,0,0,0,,Numbuh 34!
+Dialogue: 0,0:12:23.00,0:12:26.60,Default,,0,0,0,,No-o-o-o-o!
+Dialogue: 0,0:12:28.76,0:12:32.04,Default,,0,0,0,,Hah! In response to your\Ndoggy-doo bomber attack,
+Dialogue: 0,0:12:32.16,0:12:34.60,Default,,0,0,0,,I'll beef up my\Nyipper-spaniel squadron
+Dialogue: 0,0:12:34.76,0:12:36.64,Default,,0,0,0,,with posteriorial armour.
+Dialogue: 0,0:12:36.76,0:12:38.36,Default,,0,0,0,,Oohh!
+Dialogue: 0,0:12:38.56,0:12:40.60,Default,,0,0,0,,Good one,\Nbut not good enough to stop
+Dialogue: 0,0:12:40.72,0:12:42.96,Default,,0,0,0,,my skies of furry fury black cannon.
+Dialogue: 0,0:12:43.16,0:12:44.36,Default,,0,0,0,,Wow!
+Dialogue: 0,0:12:44.48,0:12:46.56,Default,,0,0,0,,When did you get yipper Numbuh 97?
+Dialogue: 0,0:12:46.76,0:12:49.60,Default,,0,0,0,,This card's like\Ntriple-double-ultra rare.
+Dialogue: 0,0:12:50.04,0:12:51.84,Default,,0,0,0,,I've got my source.
+Dialogue: 0,0:12:52.24,0:12:55.56,Default,,0,0,0,,So, that'll take care\Nof your entire squadron,
+Dialogue: 0,0:12:55.68,0:12:56.28,Default,,0,0,0,,leaving mine...
+Dialogue: 0,0:12:56.40,0:12:58.80,Default,,0,0,0,,Hey, you guys, put the\Ndorky card game on hold.
+Dialogue: 0,0:12:58.92,0:13:00.28,Default,,0,0,0,,We picked up a distress signal.
+Dialogue: 0,0:13:00.44,0:13:01.36,Default,,0,0,0,,Let's go, y'all.
+Dialogue: 0,0:13:01.72,0:13:02.44,Default,,0,0,0,,Yay!
+Dialogue: 0,0:13:02.56,0:13:04.32,Default,,0,0,0,,- Is that so?\N- Let go of the card!
+Dialogue: 0,0:13:04.44,0:13:05.44,Default,,0,0,0,,I tell you, it's mine!
+Dialogue: 0,0:13:05.56,0:13:07.16,Default,,0,0,0,,Hey, wait for me!
+Dialogue: 0,0:13:10.84,0:13:12.44,Default,,0,0,0,,And for the record, Numbuh 5,
+Dialogue: 0,0:13:12.56,0:13:15.40,Default,,0,0,0,,yipper card squadron is\Nnot "dorky."
+Dialogue: 0,0:13:15.52,0:13:18.24,Default,,0,0,0,,It's a strategy-based,\Ncollectible card game.
+Dialogue: 0,0:13:18.44,0:13:19.64,Default,,0,0,0,,Thank you very much.
+Dialogue: 0,0:13:20.16,0:13:22.84,Default,,0,0,0,,I didn't know it's a strategy\Nto be a nerd.
+Dialogue: 0,0:13:23.48,0:13:24.96,Default,,0,0,0,,Knock it off, you two.
+Dialogue: 0,0:13:25.08,0:13:27.48,Default,,0,0,0,,The distress signal is coming\Nfrom that escape ship.
+Dialogue: 0,0:13:28.56,0:13:30.20,Default,,0,0,0,,Numbuh 2, let's check for survivors.
+Dialogue: 0,0:13:30.36,0:13:31.16,Default,,0,0,0,,Roger that.
+Dialogue: 0,0:13:39.24,0:13:40.16,Default,,0,0,0,,Anything, Numbuh 3?
+Dialogue: 0,0:13:40.68,0:13:43.16,Default,,0,0,0,,Here comes Mr. Sleepyhead.
+Dialogue: 0,0:13:46.16,0:13:47.44,Default,,0,0,0,,Numbuh 42?
+Dialogue: 0,0:13:48.08,0:13:49.24,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:13:49.36,0:13:51.08,Default,,0,0,0,,Hoagie? Hoagie!
+Dialogue: 0,0:13:51.28,0:13:53.24,Default,,0,0,0,,You got to take me back to sector X!
+Dialogue: 0,0:13:53.36,0:13:55.16,Default,,0,0,0,,Whoa, slow down.
+Dialogue: 0,0:13:55.32,0:13:56.72,Default,,0,0,0,,First, tell us what happened.
+Dialogue: 0,0:13:57.56,0:13:59.20,Default,,0,0,0,,There were kathousands of them!
+Dialogue: 0,0:13:59.32,0:14:01.56,Default,,0,0,0,,And Numbuh 78 is still there!
+Dialogue: 0,0:14:01.68,0:14:03.72,Default,,0,0,0,,You left Numbuh 78 behind?
+Dialogue: 0,0:14:03.84,0:14:05.32,Default,,0,0,0,,Uh, sorry, Hoagie.
+Dialogue: 0,0:14:05.56,0:14:08.44,Default,,0,0,0,,There was nothing I could do.
+Dialogue: 0,0:14:10.00,0:14:11.36,Default,,0,0,0,,Get him to med lab.
+Dialogue: 0,0:14:11.48,0:14:12.64,Default,,0,0,0,,Then, buckle up.
+Dialogue: 0,0:14:12.76,0:14:14.76,Default,,0,0,0,,We're going on a rescue mission.
+Dialogue: 0,0:14:46.12,0:14:48.76,Default,,0,0,0,,I know this mission is\Nimportant to you Numbuh 2, but...
+Dialogue: 0,0:14:48.96,0:14:50.60,Default,,0,0,0,,maybe we should call for backup.
+Dialogue: 0,0:14:50.76,0:14:52.48,Default,,0,0,0,,Call for backup if you want.
+Dialogue: 0,0:14:52.68,0:14:54.56,Default,,0,0,0,,I'm going for Numbuh 78.
+Dialogue: 0,0:14:56.00,0:14:56.80,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:59.36,0:15:03.56,Default,,0,0,0,,Well, Mr. Patient guy,\Naren't you a sight to see.
+Dialogue: 0,0:15:03.76,0:15:05.92,Default,,0,0,0,,It's a good thing I'm here to help.
+Dialogue: 0,0:15:06.44,0:15:08.12,Default,,0,0,0,,Just a stitch more here.
+Dialogue: 0,0:15:08.88,0:15:11.80,Default,,0,0,0,,And there. Ugh! Ta-da!
+Dialogue: 0,0:15:12.56,0:15:15.72,Default,,0,0,0,,Actually, you could still use\Nsome more blush.
+Dialogue: 0,0:15:15.88,0:15:17.64,Default,,0,0,0,,Hold on, I'll get more.
+Dialogue: 0,0:15:19.52,0:15:20.52,Default,,0,0,0,,Where am I?
+Dialogue: 0,0:15:21.72,0:15:24.08,Default,,0,0,0,,I... I'm back in sector X!
+Dialogue: 0,0:15:24.24,0:15:26.64,Default,,0,0,0,,Maybe there's still time\Nto save Numbuh 78.
+Dialogue: 0,0:15:31.12,0:15:31.92,Default,,0,0,0,,Good news.
+Dialogue: 0,0:15:32.04,0:15:34.56,Default,,0,0,0,,I found some rainbow monkey\Nred lip gloss that'll...
+Dialogue: 0,0:15:35.20,0:15:36.28,Default,,0,0,0,,Hey!
+Dialogue: 0,0:15:36.40,0:15:39.04,Default,,0,0,0,,Don't tell me he went out\Nwithout applying his eyeliner.
+Dialogue: 0,0:15:41.68,0:15:43.64,Default,,0,0,0,,Nerd zombies!
+Dialogue: 0,0:15:44.52,0:15:47.44,Default,,0,0,0,,There's a whole Sci-Fi\Nconvention's worth of them!
+Dialogue: 0,0:16:01.08,0:16:01.88,Default,,0,0,0,,Keep moving!
+Dialogue: 0,0:16:02.00,0:16:02.88,Default,,0,0,0,,I'll hold them off.
+Dialogue: 0,0:16:03.08,0:16:06.28,Default,,0,0,0,,Maybe a little salsa will heat\Nthings up for these nerds.
+Dialogue: 0,0:16:10.28,0:16:12.76,Default,,0,0,0,,Uh-oh, I better switch to jalapeño.
+Dialogue: 0,0:16:12.88,0:16:15.52,Default,,0,0,0,,Come and get it, scrap-pants!\NLet's go!
+Dialogue: 0,0:16:15.64,0:16:17.72,Default,,0,0,0,,Come on,\NI've got plenty for everyone.
+Dialogue: 0,0:16:20.28,0:16:21.16,Default,,0,0,0,,Get off of me!
+Dialogue: 0,0:16:21.28,0:16:23.08,Default,,0,0,0,,Get your dirty hands off of me!
+Dialogue: 0,0:16:23.20,0:16:24.20,Default,,0,0,0,,Oh, help me!
+Dialogue: 0,0:16:24.32,0:16:25.56,Default,,0,0,0,,Somebody, help me!
+Dialogue: 0,0:16:28.52,0:16:29.48,Default,,0,0,0,,Numbuh 1!
+Dialogue: 0,0:16:29.60,0:16:30.92,Default,,0,0,0,,We got to do something.
+Dialogue: 0,0:16:31.24,0:16:32.24,Default,,0,0,0,,Toast them.
+Dialogue: 0,0:16:35.48,0:16:36.76,Default,,0,0,0,,Ha ha! Take that!
+Dialogue: 0,0:16:37.96,0:16:39.40,Default,,0,0,0,,I got something for you,
+Dialogue: 0,0:16:39.52,0:16:41.00,Default,,0,0,0,,you cruddy poindexters!
+Dialogue: 0,0:16:41.12,0:16:42.72,Default,,0,0,0,,Oh, yes, that's right.
+Dialogue: 0,0:16:42.84,0:16:45.48,Default,,0,0,0,,I've made me a kid-nerd blast that\Neats chewy pellets.
+Dialogue: 0,0:16:45.60,0:16:48.56,Default,,0,0,0,,And guess who just\Nran out of chewy pellets.
+Dialogue: 0,0:16:50.20,0:16:52.80,Default,,0,0,0,,Yeah! Oh, you won't quit?
+Dialogue: 0,0:16:52.92,0:16:54.68,Default,,0,0,0,,Numbuh 4, look out!
+Dialogue: 0,0:16:55.64,0:16:56.56,Default,,0,0,0,,Help!
+Dialogue: 0,0:16:56.68,0:16:58.68,Default,,0,0,0,,They're pulling the\Nprotectors off of me!
+Dialogue: 0,0:16:58.80,0:16:59.60,Default,,0,0,0,,You buggers!
+Dialogue: 0,0:16:59.72,0:17:00.56,Default,,0,0,0,,We've got to save him.
+Dialogue: 0,0:17:00.68,0:17:01.32,Default,,0,0,0,,Forget it!
+Dialogue: 0,0:17:01.44,0:17:03.16,Default,,0,0,0,,He's in the AV club now...
+Dialogue: 0,0:17:03.28,0:17:05.44,Default,,0,0,0,,a club I'm not about to join.
+Dialogue: 0,0:17:06.36,0:17:08.80,Default,,0,0,0,,Eat sardines, you honour students!
+Dialogue: 0,0:17:16.48,0:17:18.48,Default,,0,0,0,,We're running out of room here.
+Dialogue: 0,0:17:18.60,0:17:19.88,Default,,0,0,0,,Any ideas?
+Dialogue: 0,0:17:20.44,0:17:23.36,Default,,0,0,0,,No, it looks like\Nwe're going down there.
+Dialogue: 0,0:17:23.48,0:17:24.76,Default,,0,0,0,,Good idea.
+Dialogue: 0,0:17:32.24,0:17:34.40,Default,,0,0,0,,Come on,\Nwhat are you sitting around for?
+Dialogue: 0,0:17:34.52,0:17:36.48,Default,,0,0,0,,We got to find Numbuh 78.
+Dialogue: 0,0:17:48.08,0:17:50.08,Default,,0,0,0,,Don't shoot, Hoagie! It's me!
+Dialogue: 0,0:17:50.20,0:17:51.28,Default,,0,0,0,,Numbuh 42?
+Dialogue: 0,0:17:51.60,0:17:52.88,Default,,0,0,0,,What's with the makeover?
+Dialogue: 0,0:17:53.00,0:17:54.52,Default,,0,0,0,,And where's Numbuh 78?
+Dialogue: 0,0:17:54.64,0:17:56.08,Default,,0,0,0,,Numbuh 78's okay.
+Dialogue: 0,0:17:56.24,0:17:57.20,Default,,0,0,0,,Just follow me.
+Dialogue: 0,0:18:01.40,0:18:03.16,Default,,0,0,0,,Wow.
+Dialogue: 0,0:18:07.28,0:18:09.00,Default,,0,0,0,,She's beautiful.
+Dialogue: 0,0:18:09.12,0:18:10.36,Default,,0,0,0,,Yeah, yeah.
+Dialogue: 0,0:18:10.48,0:18:13.72,Default,,0,0,0,,So, grab your girlfriend,\Nand let's go rescue the others.
+Dialogue: 0,0:18:13.84,0:18:14.64,Default,,0,0,0,,Girlfriend?
+Dialogue: 0,0:18:15.04,0:18:17.20,Default,,0,0,0,,Yeah, get Numbuh 78,
+Dialogue: 0,0:18:17.32,0:18:19.68,Default,,0,0,0,,and let's go before\Nthe nerds find us.
+Dialogue: 0,0:18:19.84,0:18:22.16,Default,,0,0,0,,Who? My commander?
+Dialogue: 0,0:18:22.44,0:18:25.84,Default,,0,0,0,,We didn't come\Nto rescue that Numbuh 78.
+Dialogue: 0,0:18:25.96,0:18:29.08,Default,,0,0,0,,Yeah, we came for this Numbuh 78.
+Dialogue: 0,0:18:31.48,0:18:35.48,Default,,0,0,0,,Neat, huh? Numbuh 42\Nis my yipper card supplier.
+Dialogue: 0,0:18:35.60,0:18:37.92,Default,,0,0,0,,If you need a rare card,\Nhe'll find it.
+Dialogue: 0,0:18:38.04,0:18:42.44,Default,,0,0,0,,Numbuh 78 is one\Nof your stupid trading cards?
+Dialogue: 0,0:18:42.68,0:18:43.88,Default,,0,0,0,,Excuse me?
+Dialogue: 0,0:18:44.16,0:18:47.48,Default,,0,0,0,,This card adds plus-\Nto your entire squadron.
+Dialogue: 0,0:18:47.64,0:18:52.68,Default,,0,0,0,,I'm about to add plus-8 to my\Nfoot and kick both your butts!
+Dialogue: 0,0:18:52.80,0:18:55.68,Default,,0,0,0,,Now, I don't know about\Nyou and makeup boy,
+Dialogue: 0,0:18:56.08,0:18:57.36,Default,,0,0,0,,but Numbuh 5 is getting out of this
+Dialogue: 0,0:18:57.48,0:18:59.08,Default,,0,0,0,,"night of the living uncool."
+Dialogue: 0,0:18:59.96,0:19:02.56,Default,,0,0,0,,I'll trade you my\Npedigree-puppy power plane for it.
+Dialogue: 0,0:19:02.68,0:19:03.84,Default,,0,0,0,,Ooh, deal.
+Dialogue: 0,0:19:05.68,0:19:08.40,Default,,0,0,0,,All right, Numbuh 5,\Nnow we can get out of here.
+Dialogue: 0,0:19:09.24,0:19:10.12,Default,,0,0,0,,Numbuh 5?
+Dialogue: 0,0:19:29.12,0:19:30.44,Default,,0,0,0,,Numbuh 1 was right.
+Dialogue: 0,0:19:30.56,0:19:32.76,Default,,0,0,0,,We should have called for backup\Nbefore we came here.
+Dialogue: 0,0:19:32.88,0:19:35.36,Default,,0,0,0,,Man, that card has been\Nnothing but trouble.
+Dialogue: 0,0:19:35.48,0:19:37.68,Default,,0,0,0,,I should have never stole it in\Nthe first place.
+Dialogue: 0,0:19:38.00,0:19:40.28,Default,,0,0,0,,You stole Numbuh 78?
+Dialogue: 0,0:19:40.52,0:19:43.04,Default,,0,0,0,,Well, yeah,\Nyou said you had to have it.
+Dialogue: 0,0:19:43.16,0:19:44.44,Default,,0,0,0,,Well, I didn't mean, steal it.
+Dialogue: 0,0:19:44.56,0:19:46.44,Default,,0,0,0,,Don't you know\Nwhat happens to nerds
+Dialogue: 0,0:19:46.56,0:19:47.80,Default,,0,0,0,,when you steal their stuff?
+Dialogue: 0,0:20:02.52,0:20:06.44,Default,,0,0,0,,I, uh, think this is, um, yours?
+Dialogue: 0,0:20:18.80,0:20:20.28,Default,,0,0,0,,Gee, thanks.
+Dialogue: 0,0:20:20.52,0:20:23.08,Default,,0,0,0,,It's about time I got this back.
+Dialogue: 0,0:20:23.32,0:20:26.20,Default,,0,0,0,,You know, it wasn't very nice of\Nyou to take my yipper Numbuh 78.
+Dialogue: 0,0:20:26.32,0:20:26.92,Default,,0,0,0,,No.
+Dialogue: 0,0:20:27.04,0:20:28.52,Default,,0,0,0,,It's a serious breach.
+Dialogue: 0,0:20:29.72,0:20:31.88,Default,,0,0,0,,If you really wanted it,
+Dialogue: 0,0:20:32.08,0:20:35.76,Default,,0,0,0,,I'm sure we could have worked out\Na trade or something.
+Dialogue: 0,0:20:36.48,0:20:38.92,Default,,0,0,0,,Now we have a vital ingredient
+Dialogue: 0,0:20:39.04,0:20:41.28,Default,,0,0,0,,to complete our ultimate master
+Dialogue: 0,0:20:41.40,0:20:44.20,Default,,0,0,0,,lord of the yipper vat ornament!
+Dialogue: 0,0:20:44.32,0:20:46.56,Default,,0,0,0,,Excelsior!
+Dialogue: 0,0:20:47.52,0:20:49.48,Default,,0,0,0,,Hey, what about my friends?
+Dialogue: 0,0:20:49.88,0:20:51.80,Default,,0,0,0,,Oh, they're back at our clubhouse,
+Dialogue: 0,0:20:51.92,0:20:53.52,Default,,0,0,0,,being forced to watch reruns of
+Dialogue: 0,0:20:53.64,0:20:56.44,Default,,0,0,0,,"Dr. Time-space and the continuums".
+Dialogue: 0,0:20:56.56,0:21:00.08,Default,,0,0,0,,The black hole's power has\Ncreated an alternate universe
+Dialogue: 0,0:21:00.32,0:21:03.36,Default,,0,0,0,,where everyone is purple and\NFridays are opposite days.
+Dialogue: 0,0:21:03.48,0:21:04.36,Default,,0,0,0,,Turn it off!
+Dialogue: 0,0:21:04.48,0:21:06.08,Default,,0,0,0,,Please, please turn it off!
+Dialogue: 0,0:21:06.20,0:21:09.04,Default,,0,0,0,,In the name of all that's pure,\Nturn it off!
+Dialogue: 0,0:21:09.84,0:21:11.32,Default,,0,0,0,,That's terrible.
+Dialogue: 0,0:21:11.52,0:21:13.40,Default,,0,0,0,,You got to let them go!
+Dialogue: 0,0:21:13.52,0:21:17.16,Default,,0,0,0,,Never!
+Dialogue: 0,0:21:17.48,0:21:19.08,Default,,0,0,0,,Unless, of course,\Nyou have something to trade.
+Dialogue: 0,0:21:20.56,0:21:21.68,Default,,0,0,0,,Uh...
+Dialogue: 0,0:21:23.20,0:21:25.28,Default,,0,0,0,,How about a yipper Numbuh 99?
+Dialogue: 0,0:21:25.40,0:21:27.84,Default,,0,0,0,,Ooh! That is extra impossibly rare.
+Dialogue: 0,0:21:27.96,0:21:29.00,Default,,0,0,0,,Where did you get that?
+Dialogue: 0,0:21:33.48,0:21:34.72,Default,,0,0,0,,You did it.
